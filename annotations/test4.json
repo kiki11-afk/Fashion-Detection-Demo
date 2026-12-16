@@ -1,0 +1,28 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "person",
+      "points": [
+        [
+          354.28571428571445,
+          215.71428571428564
+        ],
+        [
+          868.5714285714287,
+          1839.5238095238096
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\data\\test4.png",
+  "imageData": null,
+  "imageHeight": 1860,
+  "imageWidth": 1280
+}

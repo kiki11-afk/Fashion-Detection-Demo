@@ -1,0 +1,46 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "handbag",
+      "points": [
+        [
+          669.1666666666667,
+          1035.5
+        ],
+        [
+          823.3333333333333,
+          1227.1666666666665
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "person",
+      "points": [
+        [
+          502.5,
+          535.5
+        ],
+        [
+          831.0613026819924,
+          1621.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "test1.png",
+  "imageData": null,
+  "imageHeight": 1621,
+  "imageWidth": 1280
+}
