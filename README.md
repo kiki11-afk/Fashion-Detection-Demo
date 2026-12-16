@@ -27,7 +27,15 @@ python app.py
 浏览器打开 `http://127.0.0.1:7860`。
 
 ## 6. 结果截图
-![结果图](results/th_0.5_test1.png)
+
+### 阈值 0.1 检测结果
+![阈值0.1](results/th_0.1_test1.png)
+
+### 阈值 0.5 检测结果
+![阈值0.5](results/th_0.5_test1.png)
+
+### 阈值 0.9 检测结果
+![阈值0.9](results/th_0.9_test1.png)
 
 ## 7. 项目仓库
 GitHub: https://github.com/kiki11-afk/Fashion-Detection-Demo
